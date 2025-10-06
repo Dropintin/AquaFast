@@ -1,0 +1,277 @@
+/* ========================================================= */
+/* 1. SEÇÃO NOSSA IDEIA (Código Anterior Restaurado) */
+/* ========================================================= */
+.ContainerIdeia {
+    padding: 2rem 1rem; 
+    background-color: #e5e5e5; /* Fundo cinza claro */
+  }
+  
+  .ContainerIdeia-Fundo {
+    display: none; 
+  }
+  
+  .nossaIdeia-Conteudo-Lado-a-Lado {
+    display: flex;
+    flex-direction: column; 
+    gap: 3rem; 
+    max-width: 1200px; 
+    margin: 0 auto; 
+  }
+  
+  @media (min-width: 768px) {
+    .nossaIdeia-Conteudo-Lado-a-Lado {
+      flex-direction: row; 
+      align-items: flex-start; 
+    }
+  }
+  
+  .Ideia-Imagem-wrapper {
+    position: relative;
+    width: 100%; 
+    max-width: 400px; 
+    margin: 0 auto; 
+  }
+  
+  @media (min-width: 768px) {
+    .Ideia-Imagem-wrapper {
+      width: 40%; 
+      max-width: none; 
+      flex-shrink: 0;
+      margin: 0; 
+    }
+  }
+  
+  .Ideia-Imagem {
+    width: 90%;
+    height: auto; 
+    display: block;
+    object-fit: cover;
+    border-radius: 1.5rem; 
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); 
+  }
+  
+  @media (min-width: 768px) {
+    .Ideia-Imagem {
+      border-radius: 1.5rem; 
+    }
+  }
+  
+  .nossaIdeia-bloco-texto { 
+    padding: 0; 
+    text-align: left; 
+    flex: 1; 
+    font-size: 16px;
+    margin-top: 100px;
+  }
+  
+  .nossaIdeia-Titulo {
+    font-size: 2.25rem; 
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+    color: #1f2937;
+  }
+  
+  .nossaIdeia-Texto {
+    line-height: 1.6;
+    color: var(--color-text-muted-light);
+  }
+  
+  .ObjetivoProjeto {
+    padding: 4rem 1rem;
+    background-color: white; 
+  }
+  
+
+  .Objetivo {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto 3rem; 
+    text-align: center;
+    background-color: transparent; 
+  }
+  
+  .ObjetivoTitulo {
+    font-size: 3rem; 
+    font-weight: 300; 
+    margin-bottom: 0.5rem;
+  }
+  
+  .ObjetivoTexto {
+    width: 100%;
+
+    margin: 0.5rem auto 0;
+    font-size: 1rem;
+    color: #6b7280;
+   
+  }
+  
+
+  .ContainerObjetivoBlocos {
+      display: grid;
+      gap: 1.5rem; 
+      max-width: 900px;
+      margin: 0 auto;
+      
+  }
+  
+  /* --------------------------------------------------------- */
+  /* 2.1. Estilos de cada Bloco (Hardware, Sensor, App) */
+  /* --------------------------------------------------------- */
+  .projeto-bloco-item {
+      display: flex;
+      flex-direction: column; 
+      background-color: #ffffff; 
+      border-radius: 0.75rem;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); 
+  }
+  
+  @media (min-width: 768px) {
+      .projeto-bloco-item {
+          flex-direction: row; 
+          height: 250px; 
+      }
+  }
+  
+  /* Wrapper da Imagem (40% do espaço) */
+  .projeto-bloco-imagem-wrapper {
+      position: relative;
+      width: 100%; 
+      height: 180px;
+      flex-shrink: 0;
+  }
+  
+  @media (min-width: 768px) {
+      .projeto-bloco-imagem-wrapper {
+          width: 40%; 
+          height: 100%;
+      }
+  }
+  
+  /* Fundo Colorido com Corte Diagonal */
+  .projeto-bloco-bg-color {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      /* Ajuste as cores se necessário */
+      background-image: linear-gradient(135deg, #0056b3 0%, #0056b3 50%, #b3e0ff 50%, #b3e0ff 100%);
+      z-index: 1; 
+  }
+  
+  /* Estilo da Imagem */
+  .projeto-bloco-imagem {
+      position: absolute;
+      top: 50%; 
+      left: 50%; 
+      transform: translate(-50%, -50%); 
+      
+      width: 80%; 
+      height: auto;
+      max-height: 80%; 
+      object-fit: contain; 
+      
+      border-radius: 0.5rem;
+      z-index: 2; 
+  }
+  
+  /* Wrapper do Texto (60% do espaço) */
+  .projeto-bloco-texto-wrapper {
+      padding: 1.5rem;
+      background-color: #f7f7f7; 
+      flex: 1; 
+      display: flex;
+      flex-direction: column;
+      justify-content: center; 
+  }
+  
+  .projeto-bloco-titulo-bloco {
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      color: #1f2937;
+  }
+  
+  .projeto-bloco-texto-bloco {
+      font-size: 0.95rem;
+      line-height: 1.5;
+      color: #4b5563;
+  }
+
+.ContainerNossoProjeto {
+
+    background-color: #e5e5e5; 
+    padding: 4rem ;
+  }
+  
+  .projeto-conteudo-lado-a-lado {
+    display: flex;
+    flex-direction: column; 
+    max-width: 1200px; 
+    margin: 0 auto; 
+  }
+  
+  @media (min-width: 768px) {
+    .projeto-conteudo-lado-a-lado {
+      flex-direction: row; 
+      align-items: flex-start; 
+    }
+  }
+  
+  .Projeto-Imagem-wrapper {
+    position: relative;
+    width: 100%; 
+    max-width: 450px; 
+    margin: 0 auto; 
+  }
+  
+  @media (min-width: 768px) {
+    .Projeto-Imagem-wrapper {
+      width: 50%; 
+      max-width: none; 
+      flex-shrink: 0;
+      margin: 0; 
+    }
+  }
+  
+  .Projeto-Imagem {
+    width: 60%;
+    height: auto; 
+    display: block;
+    object-fit: cover;
+    border-radius: 1.5rem; 
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    margin-left: 70px;
+  }
+  
+  /* Texto (Nosso projeto) */
+  .projeto-bloco-texto { 
+    flex: 1; 
+    font-size: 16px;
+    margin-top: 100px;
+ 
+  }
+  
+  @media (min-width: 768px) {
+    .projeto-bloco-texto {
+      margin-top: 7rem; 
+      
+    }
+  }
+  
+  .Projeto-Titulo {
+    font-size: 2.25rem; 
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+    color: #1f2937;
+  }
+  
+  .Projeto-Texto {
+    line-height: 1.6;
+    color: var(--color-text-muted-light);
+  }
+  
+  .Projeto-Texto p {
+    margin-bottom: 1.5rem;
+  }
